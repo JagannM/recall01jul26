@@ -1,1 +1,17 @@
-hi
+function sayhello(name) {
+  console.log(name);
+}
+
+sayhello("Hello Jagan");
+
+const path = require("path");
+var pathObj = path.parse(__filename);
+console.log(pathObj);
+
+const os = require("os");
+var totalMemory = os.totalmem();
+var freeMemory = os.freemem();
+var osVersion = os.version();
+console.log(`Total Memory: ${totalMemory}`); //Template String //ES6
+console.log(`Free Memory: ${freeMemory}`);
+console.log(`OS version: ${osVersion}`);
